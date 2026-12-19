@@ -1,0 +1,24 @@
+晴光咖啡館｜吧台與廚房音效
+
+義式咖啡萃取、炒菜及切菜由 hugh 錄製，透過 PDSounds 釋出至公眾領域。
+下列 Wikimedia Commons 來源頁的 Licensing 段落載有各錄音的授權聲明。
+
+義式咖啡萃取（coffee.mp3）｜Espresso machine，hugh
+Breville 義式咖啡機沖煮雙份濃縮咖啡，節選幫浦停轉及咖啡滴入杯中的聲音。
+https://commons.wikimedia.org/wiki/File:Espresso_machine.ogg#Licensing
+
+炒菜（sizzle.mp3）｜Sauteing leeks，hugh
+以橄欖油在不鏽鋼平底鍋裡拌炒韭蔥。
+https://commons.wikimedia.org/wiki/File:Sauteing_leeks.ogg#Licensing
+
+切菜（chop.mp3）｜Chopping leeks，hugh
+用刀在木砧板上切韭蔥。
+https://commons.wikimedia.org/wiki/File:Chopping_leeks.ogg#Licensing
+
+蒸奶（steam.mp3）｜Steaming Milk (Low)，sokworks
+取自 Freesound 的 Morning Coffee 音效集，用 Zoom H1essential 錄下義式咖啡機蒸奶的聲音。
+https://freesound.org/people/sokworks/sounds/868483/
+CC0 1.0　https://creativecommons.org/publicdomain/zero/1.0/
+
+四段實錄均經節選、等化、調整音量、淡入淡出，轉存為 44.1 kHz、160 kbps 的 MP3。
+咖啡機片段另外降低幫浦音量，保留收尾的滴落聲。

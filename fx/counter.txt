@@ -1,0 +1,24 @@
+晴光咖啡館｜收銀與出餐音效
+
+收銀機開啟與鈴響（register.mp3）
+原作《Cash Register》，作者 kiddpark，2013 年
+來源 https://freesound.org/people/kiddpark/sounds/201159/
+授權 CC BY 4.0 姓名標示 4.0 國際
+https://creativecommons.org/licenses/by/4.0/
+作者使用 Zoom H2 錄下老式收銀機開啟及鈴響。遊戲版擷取 0.074 至 1.344 秒。
+
+出餐鈴（bell.mp3）
+原作《service bell ring》，作者 AlaskaRobotics，2014 年
+來源 https://freesound.org/people/AlaskaRobotics/sounds/221515/
+授權 CC0 1.0 公眾領域貢獻宣告
+https://creativecommons.org/publicdomain/zero/1.0/
+作者使用 Marantz PMD660 與 Roland DR-20 錄下金屬服務鈴。遊戲版擷取 0.252 至 1.462 秒。
+
+陶瓷餐盤放上桌（plate.mp3）
+原作《Ceramic Plate Set Down.wav》，作者 bbrocer，2017 年
+來源 https://freesound.org/people/bbrocer/sounds/382643/
+授權 CC0 1.0 公眾領域貢獻宣告
+https://creativecommons.org/publicdomain/zero/1.0/
+原作收錄多次陶瓷餐盤放上桌的聲音。遊戲版擷取 20.752 至 21.252 秒。
+
+三段音效均取自 Freesound 公開高音質預覽。遊戲版剪輯時減少低頻雜訊、調整音量並加入極短淡入及尾音淡出，轉為 44.1 kHz、192 kbps MP3。時間以預覽檔為準。署名不代表原作者支持或推薦本遊戲。
