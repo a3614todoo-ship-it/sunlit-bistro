@@ -1,0 +1,40 @@
+晴光咖啡館｜配樂與樂器錄音
+
+我們為《晴光咖啡館》的七首配樂編曲、混音，節選下列樂器錄音，
+調整音高、長度、力度與聲像，加入殘響並混製成立體聲配樂。
+以下授權適用於各項原始取樣。署名不代表原作者為本遊戲背書。
+
+鋼琴｜Salamander Grand Piano v3
+Alexander Holm 錄製，採 CC BY 3.0。使用 v5、v9 兩種力度的 FLAC 單音。
+https://archive.org/details/SalamanderGrandPianoV3
+https://github.com/sfzinstruments/SalamanderGrandPiano
+
+吉他、電貝斯、長笛｜tonejs-instruments
+© 2018 Nicholaus P. Brosowsky 彙編，取樣採 CC BY 3.0。
+https://github.com/nbrosowsky/tonejs-instruments
+https://github.com/nbrosowsky/tonejs-instruments/blob/master/sample-source-info.txt
+
+・尼龍弦吉他由 quartertone 錄製，原音包 ClassicalGuitar-multisampled 採 CC BY 4.0。
+  https://freesound.org/people/quartertone/packs/11573/
+・木吉他來自 Lawrence Fritts 主持的 University of Iowa Musical Instrument Samples。
+  https://theremin.music.uiowa.edu/MIS.html
+・電貝斯來自 Karoryfer Samples。
+  https://shop.karoryfer.com/pages/free-samples
+・長笛來自下列 VSCO 2 Community Edition。
+
+長笛、低音提琴撥奏、小提琴撥奏、鐘琴、馬林巴琴｜VSCO 2 Community Edition
+Versilian Studios 發行，採 CC0 1.0。Sam Gossner 與 Simon Dalzell 錄製，
+Elan Hickler（Soundemote）剪輯。
+https://versilian-studios.com/vsco-community/
+https://github.com/sgossner/VSCO-2-CE
+
+爵士鼓、沙鈴｜Virtuosity Drums
+Versilian Studios 與 Karoryfer Samples 製作，鼓手 Austin McMahon 演奏，採 CC0 1.0。
+沙鈴取自原音庫，爵士鼓取自 backmeupplz 彙編的 virtuosity-jazz。
+https://github.com/sfzinstruments/virtuosity_drums
+https://github.com/backmeupplz/drumkit-kits/tree/main/virtuosity-jazz
+
+授權條款
+CC BY 3.0　https://creativecommons.org/licenses/by/3.0/
+CC BY 4.0　https://creativecommons.org/licenses/by/4.0/
+CC0 1.0　　https://creativecommons.org/publicdomain/zero/1.0/
